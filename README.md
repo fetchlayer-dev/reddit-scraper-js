@@ -1,14 +1,17 @@
-# Reddit Scraper & API Client for JavaScript / TypeScript
+# FetchLayer Reddit SDK for JavaScript & TypeScript
+
+> Reddit scraper & API client: search posts, comments, subreddits and users as JSON.
 
 [![npm](https://img.shields.io/npm/v/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
 [![license](https://img.shields.io/npm/l/@fetchlayer/reddit)](https://github.com/fetchlayer-dev/reddit-scraper-js/blob/main/LICENSE)
 [![types](https://img.shields.io/npm/types/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
+[![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/reddit)
 
-The official JavaScript & TypeScript SDK for the [FetchLayer](https://fetchlayer.dev) Reddit API.
+The official JavaScript & TypeScript SDK for the [FetchLayer](https://fetchlayer.dev/) Reddit API. FetchLayer is the public-data API for 41 platforms — Reddit, X/Twitter, TikTok, Instagram, YouTube, app-store and Google reviews, ad libraries, storefronts and search — over REST or as an [MCP server](https://fetchlayer.dev/mcp) for AI agents.
 
-Search posts. Scrape comments. Pull subreddit data. Get user profiles. All as clean JSON from a single API — no scraping infrastructure, no proxies, no HTML parsing.
+Search posts. Scrape comments. Pull subreddit data. Get user profiles. All as clean JSON from a single API — no HTML parsing.
 
-> **Open-source SDK, hosted API.** This package is MIT-licensed. The API requires a free [FetchLayer API key](https://fetchlayer.dev/signin) — no subscriptions, no contracts, no lock-in. Pay only for what you use.
+> **Open-source SDK, hosted API.** This package is MIT-licensed. The API requires a free [FetchLayer API key](https://fetchlayer.dev/signin) — 30 free requests, no card, no contract. Pay only for what you use.
 
 ---
 
@@ -54,7 +57,7 @@ const results = await reddit.searchPosts({
 console.log(results);
 ```
 
-**That's 4 lines to get structured Reddit data.** No OAuth, no rate-limit wrestling, no broken scrapers.
+**That's 4 lines to get structured Reddit data.** No OAuth app, no HTML parsing.
 
 ---
 
@@ -62,11 +65,10 @@ console.log(results);
 
 | Problem | FetchLayer |
 | --- | --- |
-| Reddit blocks your IP | We handle rotation and resilience |
 | HTML structure changes break your parser | You get stable JSON |
-| Reddit API has strict OAuth + rate limits | Simple Bearer token, no rate limits |
+| Reddit API has strict OAuth + rate limits | Simple Bearer token |
 | Maintaining scraping infra is a full-time job | `npm install` and done |
-| You need comments, users, AND search | 13 endpoints, one SDK |
+| You need comments, users, AND search | 13 methods, one SDK |
 
 ---
 
@@ -139,7 +141,7 @@ const comments = await reddit.getUserComments({ username: "spez", limit: 10 });
 ### Discover trending content
 
 ```ts
-const popular = await reddit.getPopularPosts({ time: "day", limit: 10 });
+const popular = await reddit.getPopularPosts({ limit: 10 });
 const topCommunities = await reddit.getLeaderboard({ limit: 10 });
 ```
 
@@ -187,7 +189,7 @@ const reddit = new FetchLayerReddit({
 
 You call FetchLayer → FetchLayer returns structured Reddit data as JSON → you use it however you want.
 
-No Reddit account needed. No OAuth setup. No scraping infrastructure on your end.
+No OAuth setup.
 
 ---
 
@@ -195,10 +197,10 @@ No Reddit account needed. No OAuth setup. No scraping infrastructure on your end
 
 | | |
 | --- | --- |
-| **Free tier** | Included with every account — start building immediately |
+| **Free to start** | 30 free requests on every new account, no card |
 | **Pay-as-you-go** | $1.99 per 1,000 requests. Credits never expire. |
 | **Subscriptions** | Available for heavy use — predictable pricing at scale |
-| **Rate limits** | None |
+| **Rate limits** | No fixed limits on the shared API |
 
 No credit card required to start. No monthly commitment. No overages. [Get your API key →](https://fetchlayer.dev/signin)
 
@@ -211,7 +213,33 @@ No credit card required to start. No monthly commitment. No overages. [Get your 
 - **Content research** — find trending topics and discussions in your niche
 - **Sentiment analysis** — pull comments and run NLP on real user opinions
 - **Competitive intelligence** — monitor mentions of any brand or product
-- **AI agents** — give your LLM real-time Reddit context via FetchLayer's [MCP server](https://fetchlayer.dev/reddit-scraper)
+- **AI agents** — give your LLM real-time Reddit context via FetchLayer's [MCP server](https://fetchlayer.dev/mcp)
+
+---
+
+## Using with AI agents and LLMs
+
+Copy this into your agent's instructions or a coding assistant:
+
+```ts
+// npm i @fetchlayer/reddit   ·   export FETCHLAYER_API_KEY=...   (free key: https://fetchlayer.dev/signin)
+import { FetchLayerReddit } from "@fetchlayer/reddit";
+const reddit = new FetchLayerReddit({ apiKey: process.env.FETCHLAYER_API_KEY! });
+const { items } = await reddit.searchPosts({ query: "best crm for startups", sort: "new", limit: 10 });
+for (const post of items ?? []) console.log(post.subreddit, post.title, post.permalink);
+```
+
+Field names follow the [FetchLayer Reddit API reference](https://fetchlayer.dev/documentation/reddit). Paging: pass a response's `nextCursor` back as `cursor` with the same other parameters. Prefer no code? Connect FetchLayer's [MCP server](https://fetchlayer.dev/mcp) to Claude, Cursor or any MCP client and ask in plain English.
+
+---
+
+## Related SDKs
+
+All official [FetchLayer](https://fetchlayer.dev/) SDKs live in the [fetchlayer-dev](https://github.com/fetchlayer-dev) organization:
+
+- [@fetchlayer/twitter](https://github.com/fetchlayer-dev/twitter-scraper-js) — Twitter/X (`npm i @fetchlayer/twitter`)
+- [@fetchlayer/youtube](https://github.com/fetchlayer-dev/youtube-scraper-js) — YouTube comments & transcripts (`npm i @fetchlayer/youtube`)
+- [@fetchlayer/appstore](https://github.com/fetchlayer-dev/appstore-scraper-js) — App Store reviews (`npm i @fetchlayer/appstore`)
 
 ---
 
