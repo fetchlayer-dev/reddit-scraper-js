@@ -13,10 +13,10 @@
 > Reddit scraper & API client: search posts, comments, subreddits and users as JSON.
 
 <p align="center">
-<a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
-<a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstatus.fetchlayer.dev%2Fbadge%2Ffetchlayer%2Fuptime.json%3Fdays%3D30%26component%3Dapi%26label%3Duptime&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
-<a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
-<a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>
+<a href="https://fetchlayer.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="https://fetchlayer.dev/api/badge/tile/requests.svg?theme=light"><img alt="FetchLayer Requests today (live)" src="https://fetchlayer.dev/api/badge/tile/requests.svg?theme=dark" width="200"></picture></a>&nbsp;
+<a href="https://status.fetchlayer.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="https://fetchlayer.dev/api/badge/tile/uptime.svg?theme=light"><img alt="FetchLayer Uptime, 30 days (live)" src="https://fetchlayer.dev/api/badge/tile/uptime.svg?theme=dark" width="200"></picture></a>&nbsp;
+<a href="https://fetchlayer.dev/mcp"><picture><source media="(prefers-color-scheme: light)" srcset="https://fetchlayer.dev/api/badge/tile/mcp-tools.svg?theme=light"><img alt="FetchLayer MCP tools (live)" src="https://fetchlayer.dev/api/badge/tile/mcp-tools.svg?theme=dark" width="200"></picture></a>&nbsp;
+<a href="https://fetchlayer.dev/documentation"><picture><source media="(prefers-color-scheme: light)" srcset="https://fetchlayer.dev/api/badge/tile/platforms.svg?theme=light"><img alt="FetchLayer Platforms (live)" src="https://fetchlayer.dev/api/badge/tile/platforms.svg?theme=dark" width="200"></picture></a>
 </p>
 
 <p align="center">
