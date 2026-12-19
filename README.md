@@ -12,6 +12,9 @@
 [![license](https://img.shields.io/npm/l/@fetchlayer/reddit)](https://github.com/fetchlayer-dev/reddit-scraper-js/blob/main/LICENSE)
 [![types](https://img.shields.io/npm/types/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
 [![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/reddit)
+[![requests today](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&style=flat)](https://fetchlayer.dev/)
+[![MCP tools](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&style=flat)](https://fetchlayer.dev/mcp)
+[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
 
 The official JavaScript & TypeScript SDK for the [FetchLayer](https://fetchlayer.dev/) Reddit API. FetchLayer is the public-data API for 41 platforms — Reddit, X/Twitter, TikTok, Instagram, YouTube, app-store and Google reviews, ad libraries, storefronts and search — over REST or as an [MCP server](https://fetchlayer.dev/mcp) for AI agents.
 
