@@ -1,5 +1,11 @@
 # FetchLayer Reddit SDK for JavaScript & TypeScript
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner-light.svg">
+  <img alt="FetchLayer for Reddit: official Reddit SDK for JavaScript and TypeScript" src="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner.png" width="100%">
+</picture>
+
 > Reddit scraper & API client: search posts, comments, subreddits and users as JSON.
 
 [![npm](https://img.shields.io/npm/v/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
