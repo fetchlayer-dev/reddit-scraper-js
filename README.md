@@ -39,6 +39,16 @@ That's it. No credit card. No trial expiration. You get free requests to start, 
 
 ## Quick start
 
+**Use it from your AI agent (no code):**
+
+```bash
+npx fetchlayer reddit
+```
+
+This finds Claude Code, Codex, Cursor, VS Code, Antigravity, OpenCode and Hermes on your machine, signs you up free and adds the FetchLayer MCP server to each one. Then ask your agent for Reddit data in plain words.
+
+**Use it from code:**
+
 ```ts
 import { FetchLayerReddit } from "@fetchlayer/reddit";
 
