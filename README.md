@@ -179,7 +179,7 @@ try {
 ```ts
 const reddit = new FetchLayerReddit({
   apiKey: "your-key",     // Required
-  baseUrl: "...",         // Default: https://fetchlayer.dev/api/reddit
+  baseUrl: "...",         // Default: https://api.fetchlayer.dev/reddit
   timeoutMs: 30000,      // Default: 30s
   fetch: customFetch,    // Default: global fetch (Node 18+)
 });

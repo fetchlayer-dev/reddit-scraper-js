@@ -28,7 +28,7 @@ import type {
   UserProfileResponse,
 } from './types';
 
-const DEFAULT_BASE_URL = 'https://fetchlayer.dev/api/reddit';
+const DEFAULT_BASE_URL = 'https://api.fetchlayer.dev/reddit';
 const DEFAULT_TIMEOUT_MS = 30_000;
 
 function normalizeBaseUrl(baseUrl: string): string {

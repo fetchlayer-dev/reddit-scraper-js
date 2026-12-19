@@ -20,7 +20,7 @@ describe('FetchLayerReddit', () => {
 
     expect(response).toEqual({ ok: true });
     expect(fetchMock).toHaveBeenCalledWith(
-      'https://fetchlayer.dev/api/reddit/search',
+      'https://api.fetchlayer.dev/reddit/search',
       expect.objectContaining({
         method: 'POST',
         headers: expect.objectContaining({
