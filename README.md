@@ -1,21 +1,25 @@
 # FetchLayer Reddit SDK for JavaScript & TypeScript
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner-light.svg">
   <img alt="FetchLayer for Reddit: official Reddit SDK for JavaScript and TypeScript" src="https://raw.githubusercontent.com/fetchlayer-dev/reddit-scraper-js/main/assets/banner.png" width="100%">
 </picture>
+</p>
 
 > Reddit scraper & API client: search posts, comments, subreddits and users as JSON.
 
-[![npm](https://img.shields.io/npm/v/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
-[![license](https://img.shields.io/npm/l/@fetchlayer/reddit)](https://github.com/fetchlayer-dev/reddit-scraper-js/blob/main/LICENSE)
-[![types](https://img.shields.io/npm/types/@fetchlayer/reddit)](https://www.npmjs.com/package/@fetchlayer/reddit)
-[![docs](https://img.shields.io/badge/docs-fetchlayer.dev-111)](https://fetchlayer.dev/documentation/reddit)
-[![platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&style=flat)](https://fetchlayer.dev/documentation)
-[![requests today](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&style=flat)](https://fetchlayer.dev/)
-[![MCP tools](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&style=flat)](https://fetchlayer.dev/mcp)
-[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
+<p align="center">
+  <a href="https://www.npmjs.com/package/@fetchlayer/reddit"><img alt="npm" src="https://img.shields.io/npm/v/@fetchlayer/reddit"></a>
+  <a href="https://github.com/fetchlayer-dev/reddit-scraper-js/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/npm/l/@fetchlayer/reddit"></a>
+  <a href="https://www.npmjs.com/package/@fetchlayer/reddit"><img alt="types" src="https://img.shields.io/npm/types/@fetchlayer/reddit"></a>
+  <a href="https://fetchlayer.dev/documentation/reddit"><img alt="docs" src="https://img.shields.io/badge/docs-fetchlayer.dev-111"></a>
+  <a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=flat"></a>
+  <a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=flat"></a>
+  <a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=flat"></a>
+  <a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&amp;label=uptime&amp;component=api"></a>
+</p>
 
 The official JavaScript & TypeScript SDK for the [FetchLayer](https://fetchlayer.dev/) Reddit API. FetchLayer is the public-data API for 41 platforms — Reddit, X/Twitter, TikTok, Instagram, YouTube, app-store and Google reviews, ad libraries, storefronts and search — over REST or as an [MCP server](https://fetchlayer.dev/mcp) for AI agents.
 
